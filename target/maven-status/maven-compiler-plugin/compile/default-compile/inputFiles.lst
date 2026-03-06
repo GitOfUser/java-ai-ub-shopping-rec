@@ -1,0 +1,13 @@
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\Application.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\controller\RecommendationController.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\model\Product.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\model\UserEvent.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\model\UserProfile.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\service\CacheManager.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\service\DeepSeekClient.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\service\HybridRecommender.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\service\ProductService.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\service\ProfileService.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\service\RedisTimeSeriesClient.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\service\UserProfileBuilder.java
+C:\Users\PC\Desktop\Lyy\LyyProject\java-ai-ub-shopping-rec\src\main\java\com\example\rec\service\UserService.java
